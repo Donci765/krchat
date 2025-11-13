@@ -1,0 +1,29 @@
+{
+"name": "Kliensoldali Rendszerek Chat App",
+"short_name": "Chat",
+"start_url" : "./mode=pwa",
+"display": "standalone",
+"icons": [
+{
+"src": "logo192.png",
+"sizes": "200x200",
+"type": "image/png"
+}
+],
+"screenshots": [
+{
+"src": "screenshot_desktop.png",
+"sizes": "1919x1030",
+"type": "image/png",
+"form_factor": "wide",
+"label": "Chat App Login Screen"
+},
+{
+"src": "screenshot_mobil.png",
+"sizes": "531x1028",
+"type": "image/png",
+"form_factor": "narrow",
+"label": "Chat App Login Screen"
+}
+]
+}
